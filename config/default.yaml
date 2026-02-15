@@ -1,0 +1,18 @@
+# Default configuration for Realtime TTS Streaming
+#
+# Voice and model settings can be overridden via CLI flags or
+# environment variables.
+
+# Voice configuration
+voice_id: "21m00Tcm4TlvDq8ikWAM"   # Rachel (built-in ElevenLabs voice)
+model_id: "eleven_monolingual_v1"    # Monolingual English v1
+
+# Audio output
+output_format: "mp3_44100_128"       # MP3, 44.1kHz, 128kbps
+
+# Optional voice settings overrides (uncomment to use)
+# voice_settings:
+#   stability: 0.5
+#   similarity_boost: 0.75
+#   style: 0.0
+#   use_speaker_boost: true
